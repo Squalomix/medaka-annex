@@ -14,7 +14,7 @@ Scheduled maintenance of the web server MedakaBase will also be announced in thi
 [Gene models on the representative genome of Medaka Hd-rR at NCBI](https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Oryzias_latipes/GCF_053564925.1-RS_2026_01/)<BR>
 Genome Browser for Hd-rR T2T assembly [Genome Data Viewer at NCBI](https://www.ncbi.nlm.nih.gov/gdv/browser/genome/?id=GCF_053564925.1)<BR>
 [Medaka Omics Data Portal at Tu Lab](http://tulab.genetics.ac.cn/medaka_omics/)<BR>
-[UTGB Medaka Genome Browser](http://utgenome.org/medaka/)<BR>
+UTGB Medaka Genome Browser (unlinked because of cessation)<BR>
 
 Auxillary information for the previous Hd-rR genome assembly (ASM223467v1, GCF_002234675.1)<BR>
 (link to 'unanchored contigs': [http://viewer.shigen.info/medaka/download.php](http://viewer.shigen.info/medaka/download.php)<BR>
@@ -33,7 +33,7 @@ File repository at [FigShare](https://figshare.com/projects/NBRP-Medaka/176391) 
 [IGV](https://software.broadinstitute.org/software/igv/) - Integrative genomics viewer for desk-top visualization<BR>
 [JBrowse2](https://jbrowse.org/jb2/download/) - The next-generation genome browser for desk-top visualization<BR>
 gVolante - interface for multi-faceted genome/transcriptome assembly assessment (unlinked because of cessation)<BR>
-[aLeaves](https://aleaves.cdb.riken.jp/aleaves/) - operable sequence collection for molecular phylogeny inference<BR>
+aLeaves(unlinked because of cessation) - operable sequence collection for molecular phylogeny inference<BR>
 [MAFFT](https://mafft.cbrc.jp/alignment/server/index.html) - multiple sequence alignment
 
 ## Gene Ontology exploration tools (accepting zebrafish)
