@@ -11,7 +11,8 @@
 .accent-sep { height: 6px; margin: 30px 0 22px; border: 0; background: linear-gradient(90deg, #F9F1D6 0%, #F0DDA0 25%, #E3C565 42%, #D4AF37 58%, #B8912A 75%, #9A7B0A 88%, #7A5F06 100%); }
 .accent-bar { height: 10px; margin: 26px 0 18px; background: linear-gradient(90deg, #F9F1D6 0%, #F0DDA0 25%, #E3C565 42%, #D4AF37 58%, #B8912A 75%, #9A7B0A 88%, #7A5F06 100%); }
 
-header, footer { position: static; }
+header { position: static; }
+footer { clear: both; text-align: center; padding: 30px 0 10px; color: #555; font-size: 14px; }
 header h1 a { color: #9A7B0A; }
 header h1 a:hover { color: #7A5F06; }
 .header-x img { border-radius: 50%; }
@@ -37,7 +38,6 @@ a:hover, a:focus { color: #7A5F06; font-weight: inherit; }
   .wrapper { width: 1200px; max-width: 96vw; }
   header { width: 180px; }
   section { width: calc(100% - 230px); }
-  footer { width: 180px; }
 }
 
 @media screen and (max-width: 960px) {
