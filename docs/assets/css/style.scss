@@ -1,0 +1,48 @@
+---
+---
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap');
+@import "{{ site.theme }}";
+
+/* Medaka Omics Reference overrides on jekyll-theme-minimal,
+   following the Squalomix site: left menu, widened content column,
+   hamburger menu on narrow screens. */
+
+.accent-sep { height: 6px; margin: 30px 0 22px; border: 0; background: linear-gradient(90deg, #F9F1D6 0%, #F0DDA0 25%, #E3C565 42%, #D4AF37 58%, #B8912A 75%, #9A7B0A 88%, #7A5F06 100%); }
+.accent-bar { height: 10px; margin: 26px 0 18px; background: linear-gradient(90deg, #F9F1D6 0%, #F0DDA0 25%, #E3C565 42%, #D4AF37 58%, #B8912A 75%, #9A7B0A 88%, #7A5F06 100%); }
+
+header, footer { position: static; }
+header h1 a { color: #9A7B0A; }
+header h1 a:hover { color: #7A5F06; }
+.header-x img { border-radius: 50%; }
+.header-note { font-size: 13px; color: #666; line-height: 1.5; }
+
+.sidenav ul { list-style: none; margin: 0 0 8px; padding: 0; }
+.sidenav li { margin: 3px 0; font-size: 15px; }
+.sidenav h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #777; margin: 16px 0 4px; }
+
+html { color-scheme: light only; }
+body { background: #fff; color: #333; font-family: "Inter", "Noto Sans JP", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.65; }
+section table { font-size: 15px; }
+a { color: #9A7B0A; }
+a:hover, a:focus { color: #7A5F06; font-weight: inherit; }
+
+.table-note { font-size: 13px; color: #555; margin: 4px 0 14px; line-height: 1.55; }
+.caution-box, .note-box { border-left: 1px solid #b8a86a; padding: 2px 0 2px 14px; margin: 18px 0 18px 6px; font-size: 14.5px; color: #333; }
+
+.nav-toggle { position: absolute; opacity: 0; pointer-events: none; }
+.nav-toggle-label { display: none; }
+
+@media screen and (min-width: 961px) {
+  .wrapper { width: 1200px; max-width: 96vw; }
+  header { width: 180px; }
+  section { width: calc(100% - 230px); }
+  footer { width: 180px; }
+}
+
+@media screen and (max-width: 960px) {
+  .nav-toggle-label { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; border: 1px solid #cfd8e3; border-radius: 6px; padding: 6px 14px; font-size: 15px; color: #9A7B0A; background: #f7fafc; margin: 4px 0 12px; }
+  .sidenav { display: none; }
+  .nav-toggle:checked ~ .sidenav { display: block; }
+  section table { display: block; overflow-x: auto; }
+}
