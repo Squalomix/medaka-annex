@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+{% if site.noindex %}    <meta name="robots" content="noindex, nofollow">
+{% endif %}{% seo %}
+    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+    {% include head-custom.html %}
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1><a href="{{ "/" | relative_url }}">Medaka<br>Omics<br>Reference</a></h1>
+        <p>for seamless<br>teleost omics</p>
+        <p class="header-x"><a href="https://x.com/NbrpMedakaOmix" title="@NbrpMedakaOmix on X" aria-label="@NbrpMedakaOmix on X"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#000"/><path transform="translate(4.8 4.8) scale(0.6)" fill="#fff" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></p>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+        <label for="nav-toggle" class="nav-toggle-label"><span aria-hidden="true">&#9776;</span> Menu</label>
+
+        <nav class="sidenav">
+          <h3>Medaka</h3>
+          <ul>
+            <li><a href="{{ "/" | relative_url }}">Home</a></li>
+            <li><a href="{{ "/useful-links/" | relative_url }}">Useful links</a></li>
+          </ul>
+          <h3>Related</h3>
+          <ul>
+            <li><a href="https://medakabase.nbrp.jp/">MedakaBase</a></li>
+            <li><a href="https://shigen.nig.ac.jp/medaka/">NBRP Medaka</a></li>
+            <li><a href="https://www.treethinkers.info/blog/tags/medakabase">Medaka Omics News</a></li>
+            <li><a href="https://github.com/Squalomix/medaka-annex">GitHub repository</a></li>
+            <li><a href="https://squalomix.github.io/">Squalomix</a></li>
+          </ul>
+          <h3>Other species</h3>
+          <ul>
+            <li><a href="{{ "/other-species/" | relative_url }}#zebrafish">Zebrafish</a></li>
+            <li><a href="{{ "/other-species/" | relative_url }}#killifish"><i>N. furzeri</i></a></li>
+            <li><a href="{{ "/other-species/" | relative_url }}#danionella">Danionella</a></li>
+            <li><a href="{{ "/other-species/" | relative_url }}#stickleback">Stickleback</a></li>
+            <li><a href="{{ "/other-species/" | relative_url }}#pufferfishes">Pufferfishes</a></li>
+            <li><a href="{{ "/other-species/" | relative_url }}#saury">Pacific saury</a></li>
+          </ul>
+        </nav>
+      </header>
+      <section>
+      {{ content }}
+      </section>
+      <footer><p>&copy; Kuraku Lab, NIG 2026&ndash;</p></footer>
+    </div>
+  </body>
+</html>
