@@ -46,11 +46,14 @@ New assemblies appear frequently, so this page does not tabulate all species/str
 
 The current (3.1) assemblies of the three strains are reported in [Suzuki et al. (2026)](https://doi.org/10.1101/gr.281813.125).
 
-| Species/strain | Previous assembly (technology) | Current assembly (technology) |
-| --- | --- | --- |
-| *O. latipes* (Hd-rR) | ASM223467v1<br>([GCF_002234675.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002234675.1/); PacBio CLR + Illumina + Sanger + Hi-C) | Olatipes_Hd-rR_3.1<br>([GCF_053564925.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053564925.1/); T2T; PacBio HiFi + ONT UL) |
-| *O. sakaizumii* (HNI) | ASM223471v1<br>([GCA_002234715.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002234715.1/); PacBio CLR + Illumina) | Olatipes_HNI_3.1<br>([GCA_053564795.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053564795.1/); PacBio HiFi + ONT UL) |
-| *O. latipes* (HSOK) | ASM223469v1<br>([GCA_002234695.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002234695.1/); PacBio CLR + Illumina) | Olatipes_HSOK_3.1<br>([GCA_052928565.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_052928565.1/); PacBio HiFi + ONT UL) |
+<table>
+<thead><tr><th>Species/strain</th><th>Previous assembly (technology)</th><th>Current assembly (technology)</th></tr></thead>
+<tbody>
+<tr><td><i>O. latipes</i> (Hd-rR)</td><td>ASM223467v1<br>(<a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002234675.1/">GCF_002234675.1</a>; PacBio CLR + Illumina + Sanger + Hi-C)</td><td>Olatipes_Hd-rR_3.1<br>(<a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053564925.1/">GCF_053564925.1</a>; T2T; PacBio HiFi + ONT UL)</td></tr>
+<tr><td><i>O. sakaizumii</i> (HNI)</td><td>ASM223471v1<br>(<a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002234715.1/">GCA_002234715.1</a>; PacBio CLR + Illumina)</td><td>Olatipes_HNI_3.1<br>(<a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053564795.1/">GCA_053564795.1</a>; PacBio HiFi + ONT UL)</td></tr>
+<tr><td><i>O. latipes</i> (HSOK)</td><td>ASM223469v1<br>(<a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002234695.1/">GCA_002234695.1</a>; PacBio CLR + Illumina)</td><td>Olatipes_HSOK_3.1<br>(<a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_052928565.1/">GCA_052928565.1</a>; PacBio HiFi + ONT UL)</td></tr>
+</tbody>
+</table>
 <a id="caution-hni-is-oryzias-sakaizumii"></a>
 <p class="table-note" markdown="1">Note: HNI is *Oryzias sakaizumii*, not *O. latipes*, but many NCBI assembly and SRA records derived from HNI are still labelled *O. latipes*. Searching by species name therefore mixes HNI data into *latipes* results, while a *sakaizumii* search misses it. Search by strain name (HNI) as well as by species name.</p>
 <p class="table-note" markdown="1">Note: In the Hd-rR T2T assembly at NCBI (GCF_053564925.1), chromosome 1 is the X chromosome, and only the Y-specific region is placed separately, as three unlocalized scaffolds assigned to chromosome 1 (chr1_Y, chr1_Y_2 and chr1_Y_3 in the Suzuki et al. gene model file). Including both X and Y at full length would cause misleading multi-mapping of reads between the largely identical chromosomes, so the shared region is represented once, on chromosome 1.</p>
