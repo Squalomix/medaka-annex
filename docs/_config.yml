@@ -1,0 +1,20 @@
+title: Medaka Omics Reference
+description: for seamless teleost omics
+theme: jekyll-theme-minimal
+show_downloads: false
+lang: en-US
+url: "https://squalomix.github.io"
+baseurl: "/medaka-annex"
+
+# Staging copy: set noindex: true and change baseurl to the staging
+# repository name (as done for the Squalomix site-test repository).
+# noindex: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      description: "Medaka Omics Reference — for seamless teleost omics, coordinated by the Medaka Informatics Team of Japan's National BioResource Project (NBRP) at the National Institute of Genetics, Mishima."
+
+twitter:
+  username: NbrpMedakaOmix
